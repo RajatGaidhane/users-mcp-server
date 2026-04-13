@@ -110,6 +110,9 @@ Start the services in this order:
 - `Update user <userId> and set role to manager`
 - `Delete user <userId>`
 
+## Demo Screenshot
+<img width="1381" height="703" alt="users-mcp-server" src="https://github.com/user-attachments/assets/14658b13-8b08-44a7-8d8e-920e01c5f489" />
+
 ## Notes
 
 - The Gradio app uses `gpt-4.1-mini`
